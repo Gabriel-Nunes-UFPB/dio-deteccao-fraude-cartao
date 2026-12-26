@@ -1,0 +1,7 @@
+# base de dados (baixada pelo notebook; passa do limite de 100 MB do GitHub)
+docs/*.csv
+docs/*.part
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
